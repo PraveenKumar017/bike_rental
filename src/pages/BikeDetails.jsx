@@ -25,8 +25,8 @@ export default function BikeDetails() {
     return (
       <div className="mx-auto max-w-7xl px-4 py-24 text-center">
         <h1 className="font-display text-3xl font-bold">Bike not found</h1>
-        <p className="mt-3 text-muted">The requested demo vehicle could not be found.</p>
-        <Link to="/bikes" className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 font-bold text-primary">
+        <p className="mt-3 text-muted">The requested vehicle could not be found.</p>
+        <Link to="/bikes" className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 font-bold text-white">
           <ArrowLeft className="h-4 w-4" /> Back to bikes
         </Link>
       </div>
@@ -78,7 +78,7 @@ export default function BikeDetails() {
   const features = [
     "Dual channel ABS",
     "Comfortable seating",
-    "Demo approved safety check",
+    "Approved safety check",
     ...(bike.fuelType === "Electric" ? ["Swappable battery / charging kit"] : ["Full tank of fuel at pickup"]),
   ];
 
@@ -90,7 +90,7 @@ export default function BikeDetails() {
 
       <div className="mt-6 grid gap-10 lg:grid-cols-2">
         <div>
-          <div className="overflow-hidden rounded-2xl border border-card bg-secondary">
+          <div className="overflow-hidden rounded-2xl border border-border bg-secondary">
             <img src={currentImage} alt={`${bike.brand} ${bike.model}`} className="h-auto w-full" />
           </div>
           {gallery.length > 1 && (
@@ -126,7 +126,7 @@ export default function BikeDetails() {
               <span>{formatINR(bike.weeklyPrice)} /week</span>
               <span>{formatINR(bike.monthlyPrice)} /month</span>
             </div>
-            <div className="mt-4 flex items-center gap-2 border-t border-card pt-4 text-sm text-muted">
+            <div className="mt-4 flex items-center gap-2 border-t border-border pt-4 text-sm text-muted">
               <ShieldCheck className="h-4 w-4 text-accent" />
               Security deposit: <span className="font-bold text-foreground">{formatINR(bike.securityDeposit)}</span>
             </div>

@@ -33,7 +33,7 @@ export default function BikeCard({ bike }) {
   };
 
   return (
-    <div className="group relative flex flex-col overflow-hidden rounded-xl bg-card transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-black/40">
+    <div className="group relative flex flex-col overflow-hidden rounded-xl bg-card transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-slate-900/10">
       <Link
         to={`/bikes/${bike.id}`}
         className="relative block aspect-[4/3] overflow-hidden bg-secondary"
@@ -97,7 +97,7 @@ export default function BikeCard({ bike }) {
 
         <button
           onClick={handleBookNow}
-          className="mt-auto w-full rounded-lg bg-accent py-3 text-sm font-bold text-primary transition-all hover:bg-amber-400"
+          className="mt-auto w-full rounded-lg bg-accent py-3 text-sm font-bold text-white transition-all hover:bg-[#D94A36]"
         >
           Book Now
         </button>

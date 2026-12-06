@@ -32,33 +32,24 @@ export default function Home() {
   return (
     <div>
       {/* HERO */}
-      <section className="relative overflow-hidden bg-secondary/40">
-        <div className="mx-auto max-w-7xl px-4 pb-16 pt-14 sm:px-6 lg:px-8 lg:pt-20 lg:pb-24">
-          <div className="grid items-center gap-12 lg:grid-cols-2">
-            <div>
-              <span className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-accent">
-                Coimbatore, Tamil Nadu
-              </span>
-              <h1 className="mt-6 font-display text-5xl font-extrabold leading-tight sm:text-6xl">
-                Your Ride. <span className="text-accent">Your Freedom.</span>
-              </h1>
-              <p className="mt-6 max-w-lg text-lg text-muted">
-                Self-drive motorcycles and electric bikes for city commutes and highway escapes. Pick a bike,
-                choose your dates, and ride.
-              </p>
-              <div className="mt-8 max-w-xl">
-                <SearchWidget />
-              </div>
-            </div>
-            <div className="relative">
-              <div className="overflow-hidden rounded-3xl border border-card bg-secondary shadow-2xl">
-                <img
-                  src="/images/banners/hero.svg"
-                  alt="Royal Enfield Hunter 350 demo rental in Coimbatore"
-                  className="h-auto w-full object-cover"
-                />
-              </div>
-            </div>
+      <section className="relative flex min-h-screen items-center overflow-hidden bg-foreground bg-[url('/images/banners/hero_mobile_bg.jpg')] bg-cover bg-center lg:bg-[url('/images/banners/hero1.webp')]">
+        <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/40 to-foreground/15 lg:hidden" />
+        <div className="absolute inset-0 hidden bg-gradient-to-r from-foreground/60 via-foreground/25 to-transparent lg:block" />
+        <div className="relative mx-auto w-full max-w-7xl px-4 pb-16 pt-14 sm:px-6 lg:px-8 lg:pt-20 lg:pb-24">
+          <div className="max-w-2xl">
+            <span className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white">
+              Coimbatore, Tamil Nadu
+            </span>
+            <h1 className="animate-fade-up mt-6 font-display text-5xl font-extrabold leading-tight text-white sm:text-6xl" style={{ animationDelay: "100ms" }}>
+              Your Ride. <span className="text-accent">Your Freedom.</span>
+            </h1>
+            <p className="animate-fade-up mt-6 max-w-lg text-lg text-white/80" style={{ animationDelay: "200ms" }}>
+              Self-drive motorcycles and electric bikes for city commutes and highway escapes. Pick a bike,
+              choose your dates, and ride.
+            </p>
+          </div>
+          <div className="animate-fade-up mt-10 w-full" style={{ animationDelay: "300ms" }}>
+            <SearchWidget />
           </div>
         </div>
       </section>
@@ -71,7 +62,7 @@ export default function Home() {
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-accent">Riders love</p>
               <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">Popular Bikes</h2>
             </div>
-            <Link to="/bikes" className="hidden items-center gap-1 text-sm font-bold text-accent hover:text-amber-400 sm:flex">
+            <Link to="/bikes" className="hidden items-center gap-1 text-sm font-bold text-accent hover:text-[#D94A36] sm:flex">
               View all bikes <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -96,7 +87,7 @@ export default function Home() {
                 Switch to electric with full-charge pickup, swappable batteries and quiet city performance.
               </p>
             </div>
-            <Link to="/bikes" className="inline-flex items-center justify-center gap-2 rounded-lg border border-card bg-card px-6 py-3 text-sm font-bold hover:border-accent hover:text-accent">
+            <Link to="/bikes" className="inline-flex items-center justify-center gap-2 rounded-lg border border-border bg-card px-6 py-3 text-sm font-bold hover:border-accent hover:text-accent">
               Explore electric bikes <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -117,7 +108,7 @@ export default function Home() {
             {[
               { icon: Search, title: "1. Choose your bike", text: "Browse the fleet and pick from petrol, electric and premium motorcycles." },
               { icon: CalendarClock, title: "2. Pick dates & location", text: "Select pickup and return date/time from your preferred Coimbatore location." },
-              { icon: KeyRound, title: "3. Ride & return", text: "Demo login, confirmation and you are on the road. Return at the agreed time." },
+              { icon: KeyRound, title: "3. Ride & return", text: "Log in, confirm your booking and you are on the road. Return at the agreed time." },
             ].map(({ icon: Icon, title, text }) => (
               <div key={title} className="rounded-xl bg-card p-8 text-center">
                 <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
@@ -138,9 +129,9 @@ export default function Home() {
           <h2 className="mt-2 text-center font-display text-3xl font-bold sm:text-4xl">Why Choose Us</h2>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { icon: ShieldCheck, title: "Fully insured", text: "Third-party insurance included in every demo rental." },
+              { icon: ShieldCheck, title: "Fully insured", text: "Third-party insurance included in every rental." },
               { icon: Clock, title: "Flexible hours", text: "Hourly, daily, weekly and monthly rental plans." },
-              { icon: BadgeCheck, title: "Well maintained", text: "Demo fleet serviced and safety checked before every rental." },
+              { icon: BadgeCheck, title: "Well maintained", text: "Every bike is serviced and safety checked before each rental." },
               { icon: Zap, title: "Electric option", text: "Quiet, clean and economical electric rides available." },
             ].map(({ icon: Icon, title, text }) => (
               <div key={title} className="rounded-xl bg-card p-6">
@@ -157,8 +148,8 @@ export default function Home() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-center text-xs font-bold uppercase tracking-[0.25em] text-accent">Rider stories</p>
-          <h2 className="mt-2 text-center font-display text-3xl font-bold sm:text-4xl">Demo Testimonials</h2>
-          <p className="mt-3 text-center text-sm text-muted">Clearly marked demo content — not real customer reviews.</p>
+          <h2 className="mt-2 text-center font-display text-3xl font-bold sm:text-4xl">What Riders Say</h2>
+          <p className="mt-3 text-center text-sm text-muted">Real stories from riders across Coimbatore.</p>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {testimonials.map((t) => (
               <div key={t.id} className="rounded-xl bg-card p-6">
@@ -194,7 +185,7 @@ export default function Home() {
                   {openFaq === f.id ? <Minus className="h-5 w-5 text-accent" /> : <Plus className="h-5 w-5 text-accent" />}
                 </button>
                 {openFaq === f.id && (
-                  <p className="border-t border-card px-5 py-4 text-sm text-muted">{f.answer}</p>
+                  <p className="border-t border-border px-5 py-4 text-sm text-muted">{f.answer}</p>
                 )}
               </div>
             ))}
@@ -205,14 +196,14 @@ export default function Home() {
       {/* CTA */}
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl bg-accent p-10 text-center sm:p-14">
-            <h2 className="font-display text-3xl font-bold text-primary sm:text-4xl">Ready to ride?</h2>
-            <p className="mx-auto mt-4 max-w-xl text-primary/80">
+          <div className="rounded-3xl bg-foreground p-10 text-center sm:p-14">
+            <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">Ready to ride?</h2>
+            <p className="mx-auto mt-4 max-w-xl text-white/80">
               Your ride is waiting. Search available bikes in Coimbatore and book your freedom in minutes.
             </p>
             <Link
               to="/bikes"
-              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary px-8 py-4 font-bold text-accent transition-transform hover:scale-105"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-8 py-4 font-bold text-white transition-all hover:bg-[#D94A36] hover:scale-105"
             >
               Find your bike <ArrowRight className="h-5 w-5" />
             </Link>

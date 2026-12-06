@@ -13,8 +13,8 @@ export default function BookingConfirmation() {
     return (
       <div className="mx-auto max-w-3xl px-4 py-24 text-center">
         <CheckCircle2 className="mx-auto h-14 w-14 text-muted" />
-        <h1 className="mt-6 font-display text-3xl font-bold">No Demo Booking Found</h1>
-        <p className="mt-3 text-muted">Your demo booking will appear here after you complete the booking flow.</p>
+        <h1 className="mt-6 font-display text-3xl font-bold">No Booking Found</h1>
+        <p className="mt-3 text-muted">Your booking will appear here after you complete the booking flow.</p>
         <Link to="/" className="btn-primary mt-8">Back to Home</Link>
       </div>
     );
@@ -31,7 +31,7 @@ export default function BookingConfirmation() {
     <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6">
       <div className="rounded-2xl bg-card p-8 text-center sm:p-12">
         <CheckCircle2 className="mx-auto h-14 w-14 text-success" />
-        <h1 className="mt-6 font-display text-3xl font-bold">Demo Booking Confirmed</h1>
+        <h1 className="mt-6 font-display text-3xl font-bold">Booking Confirmed</h1>
         <p className="mt-3 text-muted">
           Booking reference:{" "}
           <span className="font-display text-xl font-bold text-accent">{booking.reference}</span>
@@ -75,7 +75,7 @@ export default function BookingConfirmation() {
                   <span>Security deposit (refundable)</span>
                   <span className="font-semibold text-foreground">{fmt(rental.securityDeposit)}</span>
                 </div>
-                <div className="my-2 border-t border-card pt-3" />
+                <div className="my-2 border-t border-border pt-3" />
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-semibold text-foreground">Estimated total</span>
                   <span className="font-display text-xl font-bold text-accent">{fmt(rental.total)}</span>
@@ -89,7 +89,7 @@ export default function BookingConfirmation() {
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center">
           <button onClick={() => downloadReceipt(booking, bike)} className="btn-primary">
-            <Download className="h-4 w-4" /> Download Demo Receipt
+            <Download className="h-4 w-4" /> Download Receipt
           </button>
           <Link to="/" className="btn-outline">
             <Home className="h-4 w-4" /> Back to Home

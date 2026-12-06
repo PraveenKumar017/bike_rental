@@ -2,6 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --bg-main: #EAF4FB;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #DEEAF2;
+  --text-primary: #0B4A64;
+  --text-muted: #528094;
+  --brand-primary: #0B4A64;
+  --cta-primary: #F05A43;
+  --cta-text: #FFFFFF;
+  --accent-secondary: #0B4A64;
+  --border-light: #C9DBE4;
+
+  /* RGB channels so Tailwind opacity modifiers (e.g. bg-accent/10) work */
+  --bg-main-rgb: 234 244 251;
+  --bg-surface-rgb: 255 255 255;
+  --bg-subtle-rgb: 222 234 242;
+  --text-primary-rgb: 11 74 100;
+  --text-muted-rgb: 82 128 148;
+  --brand-primary-rgb: 11 74 100;
+  --cta-primary-rgb: 240 90 67;
+  --accent-secondary-rgb: 11 74 100;
+  --border-light-rgb: 201 219 228;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -23,10 +47,10 @@ main {
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3 font-bold text-primary transition-all duration-300 hover:bg-amber-400 hover:shadow-lg hover:shadow-accent/25 focus:outline-none focus:ring-2 focus:ring-accent disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3 font-bold text-white transition-all duration-300 hover:bg-[#D94A36] hover:shadow-lg hover:shadow-accent/25 focus:outline-none focus:ring-2 focus:ring-accent disabled:opacity-50 disabled:cursor-not-allowed;
   }
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-card bg-card px-6 py-3 font-semibold text-foreground transition-all duration-300 hover:border-accent hover:text-accent;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border bg-card px-6 py-3 font-semibold text-foreground transition-all duration-300 hover:border-accent hover:text-accent;
   }
   .card-surface {
     @apply rounded-xl bg-card;
@@ -40,6 +64,55 @@ textarea {
 }
 
 ::selection {
-  background: #F5A623;
-  color: #101114;
+  background: var(--cta-primary);
+  color: var(--cta-text);
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.25s ease-out;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-in,
+  .animate-slide-in-left {
+    animation: none;
+  }
 }

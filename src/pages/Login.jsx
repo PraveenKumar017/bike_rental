@@ -44,7 +44,7 @@ export default function Login() {
       rentalCharge: rental?.rentalCharge || 0,
       securityDeposit: rental?.securityDeposit || 0,
       total: rental?.total || 0,
-      status: "Demo Booking Confirmed",
+      status: "Booking Confirmed",
     };
 
     setBooking(newBooking);
@@ -79,9 +79,9 @@ export default function Login() {
       <div className="w-full rounded-2xl bg-card p-8">
         <div className="flex items-center justify-center gap-2">
           <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent">
-            <Bike className="h-6 w-6 text-primary" />
+            <Bike className="h-6 w-6 text-white" />
           </span>
-          <span className="font-display text-xl font-bold">THROTTLE</span>
+          <span className="font-display text-xl font-bold">TWINS NANBAN</span>
         </div>
 
         <h1 className="mt-6 text-center font-display text-2xl font-bold">Demo Login</h1>
@@ -107,7 +107,7 @@ export default function Login() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="demo@example.com"
-              className="w-full rounded-lg border border-card bg-secondary px-4 py-3 text-sm text-foreground outline-none focus:border-accent"
+              className="w-full rounded-lg border border-border bg-secondary px-4 py-3 text-sm text-foreground outline-none focus:border-accent"
             />
           </div>
           <div>
@@ -118,7 +118,7 @@ export default function Login() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
-              className="w-full rounded-lg border border-card bg-secondary px-4 py-3 text-sm text-foreground outline-none focus:border-accent"
+              className="w-full rounded-lg border border-border bg-secondary px-4 py-3 text-sm text-foreground outline-none focus:border-accent"
             />
           </div>
           <button type="submit" className="btn-primary w-full py-3">
@@ -131,7 +131,7 @@ export default function Login() {
         </button>
 
         <div className="mt-6 text-center">
-          <button onClick={handleCreateAccount} className="text-sm font-semibold text-accent hover:text-amber-400">
+          <button onClick={handleCreateAccount} className="text-sm font-semibold text-accent hover:text-[#D94A36]">
             Create Account
           </button>
         </div>
@@ -141,7 +141,7 @@ export default function Login() {
         </p>
 
         <p className="mt-4 text-center text-xs text-muted">
-          <Link to="/" className="font-semibold text-accent hover:text-amber-400">Back to home</Link>
+          <Link to="/" className="font-semibold text-accent hover:text-[#D94A36]">Back to home</Link>
         </p>
       </div>
     </div>

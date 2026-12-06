@@ -19,7 +19,7 @@ export default function PriceBreakdown({ bike, pickupDate, pickupTime, returnDat
           <span>Security deposit (refundable)</span>
           <span className="font-semibold text-foreground">{fmt(rental.securityDeposit)}</span>
         </div>
-        <div className="my-2 border-t border-card pt-3" />
+        <div className="my-2 border-t border-border pt-3" />
         <div className="flex items-center justify-between">
           <span className="text-sm font-semibold text-foreground">Estimated total</span>
           <span className="font-display text-xl font-bold text-accent">{fmt(rental.total)}</span>

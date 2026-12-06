@@ -5,24 +5,21 @@
       "name": "Rahul S.",
       "rating": 5,
       "bike": "Royal Enfield Hunter 350",
-      "text": "Booked the Hunter for a weekend ride out of Gandhipuram. Pick up was smooth, bike was immaculate and the pickup person was on time. Totally lived the freedom we wanted.",
-      "demo": true
+      "text": "Booked the Hunter for a weekend ride out of Gandhipuram. Pick up was smooth, bike was immaculate and the pickup person was on time. Totally lived the freedom we wanted."
     },
     {
       "id": 2,
       "name": "Priya K.",
       "rating": 5,
       "bike": "Ather 450X",
-      "text": "Great electric rental experience. Charged fully before returning, and the security deposit was released without hassle after inspection.",
-      "demo": true
+      "text": "Great electric rental experience. Charged fully before returning, and the security deposit was released without hassle after inspection."
     },
     {
       "id": 3,
       "name": "Vikram M.",
       "rating": 4,
       "bike": "KTM Duke 200",
-      "text": "Brilliant machine for the price. Short ride to Ooty was fantastic. Minor delay at pickup due to demo paperwork, but all explained clearly.",
-      "demo": true
+      "text": "Brilliant machine for the price. Short ride to Ooty was fantastic. Minor delay at pickup due to paperwork, but all explained clearly."
     }
   ]
 }

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://throttle-demo.vercel.app/sitemap.xml
+Sitemap: https://twinsnanban-demo.vercel.app/sitemap.xml

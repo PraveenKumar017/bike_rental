@@ -1,9 +1,9 @@
 function buildPdfLines(booking, bike) {
   const lines = [
-    "THROTTLE BIKE RENTAL - DEMO RECEIPT",
+    "TWINS NANBAN BIKE RENTAL - RECEIPT",
     "----------------------------------",
     `Booking Reference: ${booking.reference}`,
-    `Status: ${booking.status || "Demo Booking Confirmed"}`,
+    `Status: ${booking.status || "Booking Confirmed"}`,
     "",
     "CUSTOMER",
     `Name: ${booking.customer ? booking.customer.name : "N/A"}`,
@@ -24,7 +24,6 @@ function buildPdfLines(booking, bike) {
     `Security deposit: INR ${Number(booking.securityDeposit || 0)}`,
     `Estimated total: INR ${Number(booking.total || 0)}`,
     "",
-    "This is a DEMO booking. Not a real reservation.",
   ];
   return lines;
 }
@@ -34,7 +33,7 @@ export function downloadReceipt(booking, bike) {
   const contentParts = [];
   lines.forEach((line, i) => {
     const y = 745 - i * 20;
-    const size = line.startsWith("THROTTLE") ? 18 : 11;
+    const size = line.startsWith("TWINS NANBAN") ? 18 : 11;
     let text = line.replace(/\\/g, "\\\\").replace(/\(/g, "\\(").replace(/\)/g, "\\)");
     contentParts.push(`BT /F1 ${size} Tf 50 ${y} Td (${text}) Tj ET`);
   });
@@ -65,7 +64,7 @@ export function downloadReceipt(booking, bike) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `throttle-receipt-${booking.reference || "demo"}.pdf`;
+  a.download = `twinsnanban-receipt-${booking.reference || "receipt"}.pdf`;
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);

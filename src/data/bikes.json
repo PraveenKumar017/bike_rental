@@ -54,7 +54,7 @@
       "securityDeposit": 3000,
       "availability": "maintenance",
       "popularity": 8,
-      "description": "A timeless British twin with retro styling and modern reliability. Currently in scheduled demo maintenance.",
+      "description": "A timeless British twin with retro styling and modern reliability. Currently in scheduled maintenance.",
       "features": [
         "ABS",
         "Fuel mixner",
@@ -267,7 +267,7 @@
       "securityDeposit": 3500,
       "availability": "booked",
       "popularity": 8,
-      "description": "250cc electric scooter with 135km range and excellent city mileage. Currently booked for a demo rental period.",
+      "description": "250cc electric scooter with 135km range and excellent city mileage. Currently booked for a rental period.",
       "features": [
         "Long range battery",
         "App based control",
