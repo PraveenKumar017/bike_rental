@@ -1,0 +1,309 @@
+{
+  "bikes": [
+    {
+      "id": 1,
+      "brand": "Royal Enfield",
+      "model": "Hunter 350",
+      "category": "Premium",
+      "fuelType": "Petrol",
+      "engineCC": 349,
+      "transmission": "Manual",
+      "mileage": 35,
+      "range": null,
+      "image": "/images/bikes/bike1.png",
+      "gallery": [
+        "/images/bikes/bike1.png",
+        "/images/bikes/bike11.jpeg"
+      ],
+      "hourlyPrice": 450,
+      "dailyPrice": 3200,
+      "weeklyPrice": 7500,
+      "monthlyPrice": 18500,
+      "securityDeposit": 3000,
+      "availability": "available",
+      "popularity": 9,
+      "description": "The Hunter 350 pairs classic Royal Enfield character with a modern, agile chassis. Perfectly balanced twin-cylinder engine and low-step seat make it ideal for city riding and weekend canyon runs around Coimbatore.",
+      "features": [
+        "ABS with dual-channel",
+        "Low seat height for easy mounting",
+        "Classic fuel mixer",
+        "LED lighting",
+        "Coimbatore-specific road trip kit"
+      ],
+      "pickupLocation": "Gandhipuram"
+    },
+    {
+      "id": 2,
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "category": "Premium",
+      "fuelType": "Petrol",
+      "engineCC": 349,
+      "transmission": "Manual",
+      "mileage": 40,
+      "range": null,
+      "image": "/images/bikes/bike2.png",
+      "gallery": [
+        "/images/bikes/bike2.png",
+        "/images/bikes/bike12.png"
+      ],
+      "hourlyPrice": 420,
+      "dailyPrice": 3000,
+      "weeklyPrice": 7000,
+      "monthlyPrice": 16000,
+      "securityDeposit": 3000,
+      "availability": "maintenance",
+      "popularity": 8,
+      "description": "A timeless British twin with retro styling and modern reliability. Currently in scheduled demo maintenance.",
+      "features": [
+        "ABS",
+        "Fuel mixner",
+        "Retro cafe styling",
+        "Coimbatore road trip capable"
+      ],
+      "pickupLocation": "Peelamedu"
+    },
+    {
+      "id": 3,
+      "brand": "Royal Enfield",
+      "model": "Himalayan",
+      "category": "Premium",
+      "fuelType": "Petrol",
+      "engineCC": 411,
+      "transmission": "Manual",
+      "mileage": 25,
+      "range": null,
+      "image": "/images/bikes/bike3.png",
+      "gallery": [
+        "/images/bikes/bike3.png",
+        "/images/bikes/bike13.jpeg"
+      ],
+      "hourlyPrice": 550,
+      "dailyPrice": 4200,
+      "weeklyPrice": 9500,
+      "monthlyPrice": 22000,
+      "securityDeposit": 4000,
+      "availability": "available",
+      "popularity": 7,
+      "description": "Long-travel adventure tourer built for highway touring from Coimbatore. Raised suspension, 21-inch wheels and torquey 411cc engine.",
+      "features": [
+        "Long travel suspension",
+        "Dual ABS",
+        "Crash protection touring kit",
+        "Off-road capable"
+      ],
+      "pickupLocation": "RS Puram"
+    },
+    {
+      "id": 4,
+      "brand": "KTM",
+      "model": "Duke 200",
+      "category": "Premium",
+      "fuelType": "Petrol",
+      "engineCC": 199,
+      "transmission": "Manual",
+      "mileage": 30,
+      "range": null,
+      "image": "/images/bikes/bike4.png",
+      "gallery": [
+        "/images/bikes/bike4.png",
+        "/images/bikes/bike14.png"
+      ],
+      "hourlyPrice": 380,
+      "dailyPrice": 2800,
+      "weeklyPrice": 6500,
+      "monthlyPrice": 14500,
+      "securityDeposit": 2500,
+      "availability": "available",
+      "popularity": 8,
+      "description": "Aggressive street fighter with a 199cc single-cylinder engine. Lightweight chassis, punchy performance for spirited riding.",
+      "features": [
+        "Single channel ABS",
+        "Riding modes",
+        "Quickshifter ready",
+        "Lightweight trellis frame"
+      ],
+      "pickupLocation": "Coimbatore Airport"
+    },
+    {
+      "id": 5,
+      "brand": "Yamaha",
+      "model": "MT-15",
+      "category": "Premium",
+      "fuelType": "Petrol",
+      "engineCC": 155,
+      "transmission": "Manual",
+      "mileage": 45,
+      "range": null,
+      "image": "/images/bikes/bike5.png",
+      "gallery": [
+        "/images/bikes/bike5.png",
+        "/images/bikes/bike15.png"
+      ],
+      "hourlyPrice": 400,
+      "dailyPrice": 2900,
+      "weeklyPrice": 6800,
+      "monthlyPrice": 15000,
+      "securityDeposit": 2500,
+      "availability": "available",
+      "popularity": 7,
+      "description": "Superbike-derived naked street fighter with a 155cc crossplane feel and class-leading handling. Thrilling but manageable for first-time riders.",
+      "features": [
+        "Crossplane feel engine",
+        "Dual channel ABS",
+        "Traction control",
+        "Premium suspension"
+      ],
+      "pickupLocation": "Gandhipuram"
+    },
+    {
+      "id": 6,
+      "brand": "TVS",
+      "model": "Apache RTR 160",
+      "category": "Petrol",
+      "fuelType": "Petrol",
+      "engineCC": 164,
+      "transmission": "Manual",
+      "mileage": 35,
+      "range": null,
+      "image": "/images/bikes/bike6.png",
+      "gallery": [
+        "/images/bikes/bike6.png"
+      ],
+      "hourlyPrice": 300,
+      "dailyPrice": 2200,
+      "weeklyPrice": 5000,
+      "monthlyPrice": 11000,
+      "securityDeposit": 2000,
+      "availability": "available",
+      "popularity": 6,
+      "description": "Aggressive commuter faired sports bike. High-revving engine and sharp chassis make it a favourite for performance-oriented riders.",
+      "features": [
+        "Single channel ABS",
+        "Slipper clutch",
+        "Race tuned suspension",
+        "Low maintenance engine"
+      ],
+      "pickupLocation": "Peelamedu"
+    },
+    {
+      "id": 7,
+      "brand": "Honda",
+      "model": "Activa 6G",
+      "category": "Scooter",
+      "fuelType": "Petrol",
+      "engineCC": 149,
+      "transmission": "Automatic",
+      "mileage": 45,
+      "range": null,
+      "image": "/images/bikes/bike7.png",
+      "gallery": [
+        "/images/bikes/bike7.png"
+      ],
+      "hourlyPrice": 250,
+      "dailyPrice": 1800,
+      "weeklyPrice": 3800,
+      "monthlyPrice": 8000,
+      "securityDeposit": 1500,
+      "availability": "available",
+      "popularity": 6,
+      "description": "The best-selling automatic scooter in India with a smooth 149cc engine and seamless city mobility.",
+      "features": [
+        "Automatic transmission",
+        "ABS option",
+        "Large 12L under-seat storage",
+        "Bluetooth connectivity"
+      ],
+      "pickupLocation": "RS Puram"
+    },
+    {
+      "id": 8,
+      "brand": "Ather",
+      "model": "450X",
+      "category": "Electric",
+      "fuelType": "Electric",
+      "engineCC": 0,
+      "transmission": "Automatic",
+      "mileage": 0,
+      "range": 160,
+      "image": "/images/bikes/bike8.jpeg",
+      "gallery": [
+        "/images/bikes/bike8.jpeg"
+      ],
+      "hourlyPrice": 550,
+      "dailyPrice": 4200,
+      "weeklyPrice": 9500,
+      "monthlyPrice": 22000,
+      "securityDeposit": 4000,
+      "availability": "available",
+      "popularity": 8,
+      "description": "Swappable lithium-ion battery electric commuter with 160km real-world range and seamless city performance.",
+      "features": [
+        "Swappable battery",
+        "Regenerative braking",
+        "Dual channel ABS",
+        "Fast charging capable"
+      ],
+      "pickupLocation": "Coimbatore Airport"
+    },
+    {
+      "id": 9,
+      "brand": "Ola",
+      "model": "S1 Pro",
+      "category": "Electric",
+      "fuelType": "Electric",
+      "engineCC": 0,
+      "transmission": "Automatic",
+      "mileage": 0,
+      "range": 135,
+      "image": "/images/bikes/bike9.jpeg",
+      "gallery": [
+        "/images/bikes/bike9.jpeg"
+      ],
+      "hourlyPrice": 500,
+      "dailyPrice": 3800,
+      "weeklyPrice": 8500,
+      "monthlyPrice": 19000,
+      "securityDeposit": 3500,
+      "availability": "booked",
+      "popularity": 8,
+      "description": "250cc electric scooter with 135km range and excellent city mileage. Currently booked for a demo rental period.",
+      "features": [
+        "Long range battery",
+        "App based control",
+        "Regenerative braking"
+      ],
+      "pickupLocation": "Gandhipuram"
+    },
+    {
+      "id": 10,
+      "brand": "TVS",
+      "model": "iQube",
+      "category": "Electric",
+      "fuelType": "Electric",
+      "engineCC": 0,
+      "transmission": "Automatic",
+      "mileage": 0,
+      "range": 170,
+      "image": "/images/bikes/bike10.png",
+      "gallery": [
+        "/images/bikes/bike10.png"
+      ],
+      "hourlyPrice": 450,
+      "dailyPrice": 3400,
+      "weeklyPrice": 7800,
+      "monthlyPrice": 17500,
+      "securityDeposit": 3000,
+      "availability": "available",
+      "popularity": 7,
+      "description": "500cc electric performance scooter with 170km range and sportier handling than commuter electrics.",
+      "features": [
+        "500cc motor",
+        "Riding modes",
+        "Regenerative braking",
+        "Dual channel ABS"
+      ],
+      "pickupLocation": "Peelamedu"
+    }
+  ]
+}

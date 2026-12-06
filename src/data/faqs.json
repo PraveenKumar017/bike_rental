@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Do I need a full motorcycle licence to ride a rented bike?",
+      "answer": "This demo website represents a self-drive rental. In a live service, a valid motorcycle licence and ID would be required. For this demo, no documents are collected."
+    },
+    {
+      "id": 2,
+      "question": "What is the security deposit?",
+      "answer": "A refundable security deposit is charged per the vehicle and is released after the bike is returned in the same condition."
+    },
+    {
+      "id": 3,
+      "question": "Can I ride from Coimbatore to nearby destinations?",
+      "answer": "Yes — demo pricing applies to point-to-point rentals within the demo service area. Extended durations use weekly pricing."
+    },
+    {
+      "id": 4,
+      "question": "How does the pickup and return process work?",
+      "answer": "Demo process: customer books, completes demo login, collects the bike from the chosen location and returns it at the agreed time."
+    }
+  ]
+}

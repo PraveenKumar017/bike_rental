@@ -1,0 +1,34 @@
+{
+  "locations": [
+    {
+      "id": "gandhipuram",
+      "name": "Gandhipuram",
+      "address": "Gandhipuram Main Road, Coimbatore",
+      "phone": "+91 422 256 7890"
+    },
+    {
+      "id": "peelamedu",
+      "name": "Peelamedu",
+      "address": "Old Airport Road, Peelamedu, Coimbatore",
+      "phone": "+91 422 256 7891"
+    },
+    {
+      "id": "rs-puram",
+      "name": "RS Puram",
+      "address": "RS Puram, Coimbatore",
+      "phone": "+91 422 256 7892"
+    },
+    {
+      "id": "coimbatore-railway-station",
+      "name": "Coimbatore Railway Station",
+      "address": "Podanur Road, Coimbatore",
+      "phone": "+91 422 256 7893"
+    },
+    {
+      "id": "coimbatore-airport",
+      "name": "Coimbatore Airport",
+      "address": "Airport Road, Coimbatore",
+      "phone": "+91 422 256 7894"
+    }
+  ]
+}
